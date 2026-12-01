@@ -1,0 +1,33 @@
+1
+00:00:00,000 --> 00:00:06,000
+Meet Veil: movable, always-on-top screen masks for focused meetings.
+
+2
+00:00:06,000 --> 00:00:14,000
+Drag a mask over an area. Drag its edges or corners to resize it.
+
+3
+00:00:14,000 --> 00:00:24,000
+Adjust blur from 0 to 100%. At 10%, your document remains mostly readable.
+
+4
+00:00:24,000 --> 00:00:32,000
+Click Add, or press Command + N. Every mask has its own settings.
+
+5
+00:00:32,000 --> 00:00:40,000
+Select Circle for a round mask. It stays circular when you resize it.
+
+6
+00:00:40,000 --> 00:00:48,000
+Choose Solid Cover for an opaque mask. It fully covers the selected area.
+
+7
+00:00:48,000 --> 00:00:56,000
+Lock masks to click through to the app underneath. Use the shortcut to reopen
+controls.
+
+8
+00:00:56,000 --> 00:01:04,000
+Share the entire display, and confirm the masks appear in your meeting's sharing
+preview.
